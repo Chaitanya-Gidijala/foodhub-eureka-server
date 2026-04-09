@@ -1,0 +1,17 @@
+# Environment — never commit secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Build
+target/
+.mvn/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Config secrets
+src/main/resources/application-dev.properties
